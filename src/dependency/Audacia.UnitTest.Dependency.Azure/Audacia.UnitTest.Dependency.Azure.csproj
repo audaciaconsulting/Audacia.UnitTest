@@ -17,7 +17,7 @@
 
 	<ItemGroup>
 		<PackageReference Include="Audacia.Azure.BlobStorage" Version="2.0.2" />
-		<PackageReference Include="Audacia.CodeAnalysis" Version="2.1.0">
+		<PackageReference Include="Audacia.CodeAnalysis" Version="2.2.0">
 			<PrivateAssets>all</PrivateAssets>
 			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
 		</PackageReference>
