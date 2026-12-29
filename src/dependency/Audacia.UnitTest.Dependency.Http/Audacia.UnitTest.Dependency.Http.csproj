@@ -16,11 +16,11 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<PackageReference Include="Audacia.CodeAnalysis" Version="2.1.0">
+		<PackageReference Include="Audacia.CodeAnalysis" Version="2.2.1">
 			<PrivateAssets>all</PrivateAssets>
 			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
 		</PackageReference>
-		<PackageReference Include="Microsoft.Extensions.Http" Version="10.0.15" />
+		<PackageReference Include="Microsoft.Extensions.Http" Version="10.0.16" />
 		<PackageReference Include="NSubstitute" Version="6.2.0" />
 		<PackageReference Include="RichardSzalay.MockHttp" Version="7.1.0" />
 	</ItemGroup>

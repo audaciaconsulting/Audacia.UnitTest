@@ -57,6 +57,9 @@ dotnet_diagnostic.ACL1013.severity = warning
 # [Naming] ACL1014: Don't include numbers in identifiers
 dotnet_diagnostic.ACL1014.severity = warning
 
+# [Logging] ACL1028: Application logic should be signposted
+dotnet_diagnostic.ACL1028.severity = none
+
 # A class or interface should have a single purpose
 dotnet_diagnostic.AV1000.severity = warning
 
