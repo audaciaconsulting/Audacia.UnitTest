@@ -2,7 +2,7 @@
 
 All packages in this folder share a single version, set in `Directory.Build.props`.
 
-## 1.0.7 - 2026-13-29
+## 1.0.7 - 2026-12-29
 
 ### Changed
 
